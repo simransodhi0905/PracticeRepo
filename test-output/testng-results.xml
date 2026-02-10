@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-28T17:26:32 IST" name="Free CRM Application Test Suite" finished-at="2026-01-28T17:33:24 IST" duration-ms="411923">
+    <groups>
+    </groups>
+    <test started-at="2026-01-28T17:26:32 IST" name="Free CRM Application Test Folder" finished-at="2026-01-28T17:33:24 IST" duration-ms="411923">
+      <class name="com.crm.qa.test.HomePageTest">
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:com.crm.qa.test.HomePageTest@1184ab05]" started-at="2026-01-28T17:26:32 IST" name="SetUp" finished-at="2026-01-28T17:27:44 IST" duration-ms="71545" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="homePageTitleTest()[pri:1, instance:com.crm.qa.test.HomePageTest@1184ab05]" started-at="2026-01-28T17:27:44 IST" name="homePageTitleTest" finished-at="2026-01-28T17:27:44 IST" duration-ms="35" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- homePageTitleTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.crm.qa.test.HomePageTest@1184ab05]" started-at="2026-01-28T17:27:44 IST" name="tearDown" finished-at="2026-01-28T17:27:44 IST" duration-ms="146" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:com.crm.qa.test.HomePageTest@1184ab05]" started-at="2026-01-28T17:27:44 IST" name="SetUp" finished-at="2026-01-28T17:28:22 IST" duration-ms="38176" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="logoTest()[pri:2, instance:com.crm.qa.test.HomePageTest@1184ab05]" started-at="2026-01-28T17:28:22 IST" name="logoTest" finished-at="2026-01-28T17:28:29 IST" duration-ms="6824" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.crm.qa.test.HomePageTest@1184ab05]" started-at="2026-01-28T17:28:29 IST" name="tearDown" finished-at="2026-01-28T17:28:29 IST" duration-ms="130" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.crm.qa.test.HomePageTest -->
+      <class name="com.crm.qa.test.LoginPageTest">
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:com.crm.qa.test.LoginPageTest@17046283]" started-at="2026-01-28T17:32:11 IST" name="SetUp" finished-at="2026-01-28T17:33:13 IST" duration-ms="61778" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="loginTest()[pri:0, instance:com.crm.qa.test.LoginPageTest@17046283]" started-at="2026-01-28T17:33:13 IST" name="loginTest" finished-at="2026-01-28T17:33:24 IST" duration-ms="11147" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+      </class> <!-- com.crm.qa.test.LoginPageTest -->
+      <class name="com.crm.qa.test.profilePageTest">
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:com.crm.qa.test.profilePageTest@70e8f8e]" started-at="2026-01-28T17:28:29 IST" name="SetUp" finished-at="2026-01-28T17:29:45 IST" duration-ms="75251" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="menuItemsDisplayedtest()[pri:0, instance:com.crm.qa.test.profilePageTest@70e8f8e]" started-at="2026-01-28T17:29:45 IST" name="menuItemsDisplayedtest" finished-at="2026-01-28T17:30:21 IST" duration-ms="35963" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- menuItemsDisplayedtest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.crm.qa.test.profilePageTest@70e8f8e]" started-at="2026-01-28T17:30:21 IST" name="tearDown" finished-at="2026-01-28T17:30:21 IST" duration-ms="154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:com.crm.qa.test.profilePageTest@70e8f8e]" started-at="2026-01-28T17:30:21 IST" name="SetUp" finished-at="2026-01-28T17:31:37 IST" duration-ms="76204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="userNameDisplayedtest()[pri:0, instance:com.crm.qa.test.profilePageTest@70e8f8e]" started-at="2026-01-28T17:31:37 IST" name="userNameDisplayedtest" finished-at="2026-01-28T17:32:11 IST" duration-ms="34279" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userNameDisplayedtest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.crm.qa.test.profilePageTest@70e8f8e]" started-at="2026-01-28T17:32:11 IST" name="tearDown" finished-at="2026-01-28T17:32:11 IST" duration-ms="175" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.crm.qa.test.profilePageTest -->
+    </test> <!-- Free CRM Application Test Folder -->
+  </suite> <!-- Free CRM Application Test Suite -->
+</testng-results>
