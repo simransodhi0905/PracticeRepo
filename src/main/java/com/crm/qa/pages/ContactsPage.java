@@ -55,6 +55,8 @@ public class ContactsPage extends TestBase{
 		//TestUtil.clickOn(3, saveBtn);
 		Thread.sleep(3000);
 		System.out.println("Button clicked successfully");
+		System.out.println("Demoing to push in Git");
+
 	}
 	
 	
