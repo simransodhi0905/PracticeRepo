@@ -57,6 +57,7 @@ public class ContactsPage extends TestBase{
 		System.out.println("Button clicked successfully");
 		System.out.println("Demoing to push in Git");
 		System.out.println("Demoing merge of develop with master");
+		System.out.println("Checking if push is required after");
 
 	}
 	
